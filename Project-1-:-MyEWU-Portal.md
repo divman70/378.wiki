@@ -1,6 +1,7 @@
 ## Goals
+* Customized design for My.EWU.edu portal
+* Design for another student (user), not yourself
 * Conduct user research process
-* Design for a user, not yourself
 * Produce a Style Tile from received persona
 
 ## Background
@@ -24,15 +25,12 @@ Find a classmate. Trade your persona with theirs. Design a Style Tile for that p
 > If you ask people what they want, they'll say a faster horse. Give them a car. 
 
 * Conduct an interview with the person you are designing for
-* Attempt to understand client vs. asking "What do you want?"
-* Ask leading questions, like what colors do you wear vs. what color palette do you want? 
-* How would you like to be portrayed vs. what images should I use?
-* Collect ideas, images, and content from them
-* Design is research first, else it's just guessing
+* Attempt to understand the users vs. asking "What do you want?"
+* What would need to change - to get them to use it? 
 
 ## 3. PRODUCTION : Style Tile
 * Create a style tile using the template provided
-* Replace all elements with style tile templat that reflects the persona research
+* Replace all elements with style tile template that reflects the persona research
 * E.g. What types of logos, colors, textures, adjectives, headings, typefaces, reflect that persona
 * REF: [Style Tiles by Samantha Warren](http://styletil.es)
 
@@ -44,6 +42,7 @@ Find a classmate. Trade your persona with theirs. Design a Style Tile for that p
 * Google for it. 
 
 ## Student Examples
+Examples of completed Personas with accompanying Style Tile. 
 
 * [Devyn J.](http://jimjam56.github.io/Persona-Research/)
 * [Tyler W.](http://natejohnston.github.io/Persona-Research/)
