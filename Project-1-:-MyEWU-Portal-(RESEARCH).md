@@ -1,3 +1,5 @@
+## Due: Friday, 1/24 at 1pm
+
 ## Goals
 * Customized design for My.EWU.edu portal
 * Design for another student (user), not yourself
@@ -20,7 +22,7 @@ See Student Examples below.
 * REF: [Flickr Pool of Personas](http://www.flickr.com/photos/jasontravis/sets/72157603258446753/with/8615717541/)
 
 ## 2. STAKEHOLDER INTERVIEW : Trade with Classmate
-Find a classmate. Trade your persona with theirs. Design a Style Tile for that person - not yourself. 
+Find a classmate. Trade your persona with theirs. Design a Style Tile for that person - not yourself. Save questions and answers to Wiki in your repo. 
 
 > If you ask people what they want, they'll say a faster horse. Give them a car. 
 
@@ -32,6 +34,7 @@ Find a classmate. Trade your persona with theirs. Design a Style Tile for that p
 * Create a style tile using the template provided
 * Replace all elements with style tile template that reflects the persona research
 * E.g. What types of logos, colors, textures, adjectives, headings, typefaces, reflect that persona
+* Save Style Tile to your repo
 * REF: [Style Tiles by Samantha Warren](http://styletil.es)
 
 ## Optional Resources for Style Tile
@@ -49,3 +52,11 @@ Examples of completed Personas with accompanying Style Tile.
 * [Jim P.](http://devynjohnsen.github.io/Persona-Research/)
 * [Ashley C.](https://raw.github.com/jrstrickland345/P5_Persona/master/Ashley-Chaffin-Persona.jpeg)
 * [Roy B.](http://achaffin25.github.io/P5-Persona-Research/site/)
+
+## Submission
+Save these items to your repo. Provide URL to the repo. Items to save: 
+
+[] Received Persona you traded for
+[] Interview Questions to Wiki
+[] Style Tile for received persona
+[] Provide URL to this repo
