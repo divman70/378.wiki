@@ -7,6 +7,7 @@
 ## Code School
 
 * [Working with the DOM](http://try.jquery.com/levels/3/)
+* Create pen to demonstrate
 
 ***
 #Design
