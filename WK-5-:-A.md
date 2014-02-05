@@ -5,25 +5,19 @@
 * 3:00 - Sign in process.
 * 4:58 - Purpose? 
 * 11:57 - User objectives?
+* [Help Me, Help You](https://docs.google.com/forms/d/1JjRbR3zeyG5FOjqaLoC_M8_ZP4Vh_bIJaGmn236CqKw)
 
-# Code
-## jQuery
+# CODE
 
-* Debugging with console.log() 
-* [Pen A](http://codepen.io/manikoth/pen/gniad)
-* [Pen B](http://codepen.io/manikoth/pen/ADBye)
-* [Pen C](http://codepen.io/manikoth/pen/HxFhd)
+## jQuery - Listening to DOM Events
+* console.log()
 
 ## P2: DRV App (code)
 
-* cont. rapid prototype w/ [Foundation Framework - Docs](http://foundation.zurb.com/docs/)
-* Use JavaScript addons
 
-***
+# DESIGN
 
-# Design
 ## P2: DRV App (work time)
 
-* **[378 Start](https://github.com/vcd/378-Starter)**
 * Work time
 * Check on progress
