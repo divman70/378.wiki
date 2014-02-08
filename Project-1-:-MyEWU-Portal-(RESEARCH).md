@@ -1,5 +1,3 @@
-## Due: Friday, 1/24 at 1pm
-
 ## Goals
 * Customized design for My.EWU.edu portal
 * Design for another student (user), not yourself
