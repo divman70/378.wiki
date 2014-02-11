@@ -31,8 +31,8 @@ Stage the completed, or nearly completed portal for your user on GitHub. Get fee
 ## Submission
 Checklist below for submission. 
 
-[ ] Submit URLs at [Submission Form](https://manikoth.typeform.com/to/rUT3Sc)
-[ ] Repo named **p3-myewu-portal**
-[ ] Completed prototype saved to repo
-[ ] Repo staged to : **UserName.github.io/p3-myewu-portal**
-[ ] Completed sketches 
+* [ ] Submit URLs at [Submission Form](https://manikoth.typeform.com/to/rUT3Sc)
+* [ ] Repo named **p3-myewu-portal**
+* [ ] Completed prototype saved to repo
+* [ ] Repo staged to : **UserName.github.io/p3-myewu-portal**
+* [ ] Completed sketches 
