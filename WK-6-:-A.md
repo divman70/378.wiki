@@ -27,16 +27,19 @@
 ## Exercises
 #### A. Forms with Foundation
 * [Create a form with website starter](https://github.com/vcd/378-Starter) using [Foundation Framework](http://foundation.zurb.com/docs/components/forms.html)
+* [Completed Example](https://github.com/vcd/form-test)
 
 #### B. Transit Plugin
 * [Create a form with website starter](https://github.com/vcd/378-Starter)
 * [Transit Plugin](http://ricostacruz.com/jquery.transit/)
 * Good for sites that require animations
+* [Completed Example](https://github.com/vcd/transit-plugin)
 
 #### C. Animate.CSS
 * [Create a form with website starter](https://github.com/vcd/378-Starter)
 * [Animate.cs](http://daneden.github.io/animate.css/)
 * Animations are bonus
+* [Completed Example](https://github.com/vcd/animate-css)
 
 ## JavaScript Part I : Overview
 * Rachel Nabors, JavaScript for Designers : [Presentation](http://www.youtube.com/watch?v=rkR0RCfI0XM) - [slides](http://rachelnabors.com/javascript-for-designers/)
