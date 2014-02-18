@@ -23,6 +23,15 @@
 
 Continue extending jQuery with plugins. 
 
+## Part II: The Basics
+
+* [Khan Academy - Computer Programming](https://www.khanacademy.org/cs)
+* Supplement to Chapter 10: Introducing JavaScript
+
 ## Exercise A
-* [Lettering.js](http://letteringjs.com/)
-* 
+* [378 Starter](https://github.com/vcd/378-Starter)
+* [Lettering.js](http://letteringjs.com/) via Unheap.com
+
+## Exercise B
+* [378 Starter](https://github.com/vcd/378-Starter)
+* [Map Place Plugin](http://maplacejs.com/) via Unheap.com
