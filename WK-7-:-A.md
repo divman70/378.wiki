@@ -5,4 +5,9 @@
 
 # DESIGN
 
+## P4: Sushi Menu
+* [Projec 4: Sushi Res]()
+P4: Sushi Menu (tba) — due Sunday, 2/23 by Midnight
+
+## Sitemapping
 # CODE
