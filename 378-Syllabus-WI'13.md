@@ -94,18 +94,17 @@ Google's Chrome will be the primary browser. Chrome Dev Tools are included in th
 # Grading & Evaluation
 
 ## Weights
-* Portfolio Website	15%
-* Projects			25%
-* Assignments		25%
-* In Class Midterm	15%
-* In Class Final  	20%
+* Assignments	        35%
+* Projects 1 to 5	35%
+* Final Project (P6)	15%
+* In Class Final	15%
 
 ## Scores
 * A	3.5 – 4.0	90% – 100% 
 * B	3.0 – 3.4 	80% – 89%
 * C	2.0 – 2.9	70% – 79%
 * D	1.0 – 1.9	60% – 69%
-* F	0.0			59% – below
+* F	0.0		59% – below
 
 ## Evaluation
 
