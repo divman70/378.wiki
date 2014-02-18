@@ -95,9 +95,9 @@ Google's Chrome will be the primary browser. Chrome Dev Tools are included in th
 
 ## Weights
 * Assignments	        35%
-* Projects 1 to 5	35%
-* Final Project (P6)	15%
-* In Class Final	15%
+* Projects 1 to 6 	45%
+* Final Project (P7)	10%
+* In Class Final	10%
 
 ## Scores
 * A	3.5 – 4.0	90% – 100% 
