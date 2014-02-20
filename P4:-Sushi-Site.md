@@ -27,6 +27,6 @@ See examples of one page site designs:
 
 * [ ] Name rep _**p4-sushi-site**_
 * [ ] Add a jQuery plugin to Zurb's Foundation. See [Unheap.com](http://unheap.com)
-* [ ] Stage to GitHub, e.g. UserName.github.io/p3-myewu-portal
+* [ ] Stage to GitHub, e.g. UserName.github.io/p3-sushi-site
 * [ ] [Submission Page](https://manikoth.typeform.com/to/NC2QID)
 
