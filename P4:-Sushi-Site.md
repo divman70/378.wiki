@@ -13,7 +13,7 @@ A one page site-redesign would solve these problems:
 
 * Provide the information current sushi diners want
 * Attract new/potential sushi diners
-* Create a website reflective of their restaruants
+* Create a website reflective of their restaurants
 
 ## Research 
 See examples of one page site designs: 
