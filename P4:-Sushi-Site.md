@@ -22,7 +22,8 @@ See examples of one page site designs:
 * [Single Page Websites](http://www.awwwards.com/websites/single-page/)
 * [One Page Mania](http://onepagemania.com/)
 
-## Content
+## Content Design
+What makes this restaurant unique? 
 
 #### Menu (Required)
 * Use [sample menu content](https://github.com/vcd/378/wiki/Sushi-Menu-Content) provided
