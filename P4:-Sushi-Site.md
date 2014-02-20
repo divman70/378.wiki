@@ -1,0 +1,32 @@
+## Goals
+
+* Due Sunday, 2/23 by Midnight
+* Create a functional and customized prototype Utilize Zurb Foundation 5 framework 
+* Extend jQuery with a plugin
+* Continue practice rapid prototyping design process
+* Use Zurbs RWD features for a single page website design
+
+## Background
+[Maru Sushi Spokane](http://sushimaruspokane.com/) is in need for a resdesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
+
+A one page site-redesign would solve these problems: 
+
+* Provide the information current sushi diners want
+* Attract new/potential sushi diners
+* Create a website reflective of their restaruants
+
+## Research 
+See examples of one page site designs: 
+
+* [One Page Love](http://onepagelove.com/)
+* [Single Page Websites](http://www.awwwards.com/websites/single-page/)
+* [One Page Mania](http://onepagemania.com/)
+
+
+## Requirements
+
+* [ ] Name rep _**p4-sushi-site**_
+* [ ] Add a jQuery plugin to Zurb's Foundation. See [Unheap.com](http://unheap.com)
+* [ ] Stage to GitHub, e.g. UserName.github.io/p3-myewu-portal
+* [ ] [Submission Page](https://manikoth.typeform.com/to/NC2QID)
+
