@@ -30,6 +30,9 @@ Page 216 in textbook.
 * see variables names you cannot use or _**reserved words**_
 * Null vs. Undefined. See [Example 10-4](https://www.dropbox.com/s/iznwua62phqk8hg/chapter10.zip)
 
+#### Randomizer
+
+* [Random Generator](https://gist.github.com/manikoth/4729113)
 
 # DESIGN
 
