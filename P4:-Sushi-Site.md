@@ -24,7 +24,21 @@ See examples of one page site designs:
 
 ## Content
 
-Copy/extract content for you redesign from the existing [Maru Sushi Spokane](http://sushimaruspokane.com/) website. 
+#### Menu (Required)
+* Use [sample menu content](https://github.com/vcd/378/wiki/Sushi-Menu-Content) provided
+* Find your own placeholder images. Images do not need to match menu items.
+
+#### Contact (Required)
+* Address Sushi Maru
+ - River Park Square
+ - 808 West Main Avenue Suite #105
+ - Spokane, WA 99201
+* Phone (509) 455-3900
+* Email maruspokane@gmail.com
+* Map
+
+#### Additional Content Optional
+* Copy/extract any existing content [Maru Sushi Spokane](http://sushimaruspokane.com/) website. 
 
 ## Requirements
 
