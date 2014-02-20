@@ -22,6 +22,9 @@ See examples of one page site designs:
 * [Single Page Websites](http://www.awwwards.com/websites/single-page/)
 * [One Page Mania](http://onepagemania.com/)
 
+## Content
+
+Copy/extract content for you redesign from the existing [Maru Sushi Spokane](http://sushimaruspokane.com/) website. 
 
 ## Requirements
 
