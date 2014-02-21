@@ -3,7 +3,7 @@
 * Due Sunday, 2/23 by Midnight
 * Create a functional and customized prototype Utilize Zurb Foundation 5 framework 
 * Extend jQuery with a plugin
-* Continue practice rapid prototyping design process
+* Rapid prototyping process: communicate highest fidelity, as quickly a possible. 
 * Use Zurbs RWD features for a single page website design
 
 ## Project Definition
