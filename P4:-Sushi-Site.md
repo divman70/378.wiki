@@ -9,9 +9,9 @@
 ## Project Definition
 You, as the designer, need to address these points.   
 
-* RESEARCH: What problems exist? 
-* USERS: Our are the users? 
-* DESIGN: What are the solutions to these problems? 
+* RESEARCH: What problems exist? Why a redesign?  
+* USERS: Who are the users? 
+* DESIGN: What are **your** solutions to these problems? 
 
 ## Background
 [Maru Sushi Spokane](http://sushimaruspokane.com/) is in need for a resdesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
