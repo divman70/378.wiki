@@ -6,6 +6,12 @@
 * Continue practice rapid prototyping design process
 * Use Zurbs RWD features for a single page website design
 
+## Project Definition
+
+* What problems exist? 
+* Our are the users? 
+* What are the solutions to these problems? 
+
 ## Background
 [Maru Sushi Spokane](http://sushimaruspokane.com/) is in need for a resdesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
 
