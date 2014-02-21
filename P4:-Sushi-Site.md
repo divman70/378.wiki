@@ -55,7 +55,7 @@ What makes this restaurant unique?
 ## Requirements
 
 * [ ] Name rep _**p4-sushi-site**_
-* [ ] Add a jQuery plugin to Zurb's Foundation. See [Unheap.com](http://unheap.com)
+* [ ] Add a plugin. Choose from Zurb's Foundation JS or [Unheap.com](http://unheap.com)
 * [ ] Stage to GitHub, e.g. UserName.github.io/p3-sushi-site
 * [ ] [Submission Page](https://manikoth.typeform.com/to/NC2QID)
 
