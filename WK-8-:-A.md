@@ -6,6 +6,13 @@ Real world example of research process before design.
 * Textbook: Planning the Site Map pg. 61
 * View example from Magner Sanborn for [Memjet.com](http://memjet.com)
 
+#### Wireframing
+Outlines, blueprints, or visual user flow of low fidelity. Wireframes demonstrates general layout and navigation paths.
+
+* Textbook: Pages 27-28
+* [Examples of Wireframes](http://wireframes.tumblr.com/)
+* Prototyping via [Wireframe.cc](https://wireframe.cc/)
+
 # CODE
 Continue JavaScript and Programming fundamentals.
 
@@ -19,6 +26,7 @@ Continue JavaScript and Programming fundamentals.
 #### TextBook
 * Functions pg. 303. 
 * Events Listeners. pg. 306
+* See Textbook Examples: [10.5 & 10.6](https://www.dropbox.com/s/iznwua62phqk8hg/chapter10.zip)
 
 #### Loops, Functions, Events
 An intro. **_loops_**. Revisit _**functions**_ and _**events**_ via animation. 
@@ -42,7 +50,8 @@ When to use, and _not_ to use quotes.
 
 ## Application
 
-#### Thumbnail Gallery Viewer
-Create custom using functions, and multiple events. 
+#### P5: Image Gallery
+Create repo _**p5-image-gallery**_ and create Grid and List view. 
 
-* Mouseenter, mouseleave
+* [P5: Image Gallery](https://github.com/vcd/378/wiki/P5:-Image-Gallery)
+* Prototyping via [Wireframe.cc](https://wireframe.cc/)
