@@ -24,6 +24,8 @@ Using the Zurb 5 Foundation framework, create a working, and customized interact
 ## 3. Style 
 After a working prototype is complete, custom style the prototype. 
 
+* [Student Example](http://studentweb.ewu.edu/jmcmichael/378/project1/)
+
 ## 4. Staging & Review
 Stage the completed prototype for your user on GitHub. Get feedback and discuss the strengths and weaknesses. Make any necessary iterations. 
 
