@@ -2,9 +2,9 @@
 
 * Due Sunday, 3/02 by Midnight
 * Redesign [Fascinating Pics](http://www.fascinatingpics.com/) for the Desktop
-* Extend jQuery with a plugin
+* Create a gallery detail page with a jQuery plugin
+* Carousel slider including Foundations _**Orbit Slider**_ cannot be used
 * Rapid prototyping process: communicate highest fidelity, as quickly a possible. 
-* Use Zurbs RWD features for a single page website design
 
 ## Project Definition
 You, as the designer, need to address these points.   
@@ -15,6 +15,12 @@ You, as the designer, need to address these points.
 
 ## 1. Background
 [Fascinating Pics](http://www.fascinatingpics.com/) wants to drive traffic to their desktop website. There are many more Twitter followers and FaceBook fans. However, the website are where the advertisements are. Also, the interface is difficult to use, and visual design is out-dated. 
+
+The general consensus by usability expert is that carousels are not the only, or the best option. You will not be allowed to use a carousel slider of any kind. 
+
+* [Carousels by Brad Frost](http://bradfrostweb.com/blog/post/carousels/)
+* [Carousel Click Rates](http://weedygarden.net/2013/01/carousel-stats/)
+* [Alternatives to Carousels](http://mightybytes.com/blog/5-alternatives-using-carousel-website-homepage/)
 
 ## 2. Prototype
 Using the Zurb 5 Foundation framework, create a working, and customized interactive prototype. Users should be able to click through the interface, get and an idea of overall interaction and features.  
@@ -35,4 +41,3 @@ Complete checklist below for submission.
 * [ ] Repo named **p5-image-gallery**
 * [ ] Repo staged to : **UserName.github.io/p5-image-gallery**
 * [ ] Submit URLs at [Submission Form for P5](https://manikoth.typeform.com/to/U6GurW)
-
