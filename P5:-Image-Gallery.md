@@ -1,7 +1,7 @@
 ## Goals
 
 * Due Sunday, 3/02 by Midnight
-* Redesign [Fascinating Pics](http://www.fascinatingpics.com/) for the Desktop
+* Redesign [Fascinating Pics](http://www.fascinatingpics.com/) for the Desktop using their content
 * Create a gallery detail page with a jQuery plugin
 * Carousel slider including Foundations _**Orbit Slider**_ cannot be used
 * Rapid prototyping process: communicate highest fidelity, as quickly a possible. 
