@@ -30,7 +30,7 @@ Stage the completed prototype for your user on GitHub. Get feedback and discuss 
 ## 5. Submission
 Complete checklist below for submission. 
 
-* [ ] Repo named **p4-image-gallery**
-* [ ] Repo staged to : **UserName.github.io/p4-image-gallery**
-* [ ] Submit URLs at [Submission Form](https://manikoth.typeform.com/to/rUT3Sc)
+* [ ] Repo named **p5-image-gallery**
+* [ ] Repo staged to : **UserName.github.io/p5-image-gallery**
+* [ ] Submit URLs at [Submission Form for P5](https://manikoth.typeform.com/to/U6GurW)
 
