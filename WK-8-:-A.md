@@ -12,6 +12,7 @@ Outlines, blueprints, or visual user flow of low fidelity. Wireframes demonstrat
 * Textbook: Pages 27-28
 * [Examples of Wireframes](http://wireframes.tumblr.com/)
 * Prototyping via [Wireframe.cc](https://wireframe.cc/)
+* [Wireframe Resources](https://hackdesign.org/toolkit/wireframing)
 
 # CODE
 Continue JavaScript and Programming fundamentals.
