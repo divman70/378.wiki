@@ -2,8 +2,9 @@
 
 * Due Sunday, 3/02 by Midnight
 * Redesign [Fascinating Pics](http://www.fascinatingpics.com/) for the Desktop using their content
-* Create a gallery detail page with a jQuery plugin
-* Carousel slider including Foundations _**Orbit Slider**_ cannot be used
+* Homepage: Use Grid View & List View filtering from [sample P5: Image Gallery](https://github.com/vcd/p5-image-gallery)
+* Detail Page: Create a gallery detail page with a jQuery plugin
+* Carousel slider without Foundation's _**Orbit Slider**_ cannot be used
 * Rapid prototyping process: communicate highest fidelity, as quickly a possible. 
 
 ## Project Definition
@@ -38,6 +39,7 @@ Stage the completed prototype for your user on GitHub. Get feedback and discuss 
 ## 5. Submission
 Complete checklist below for submission. 
 
-* [ ] Repo named **p5-image-gallery**
-* [ ] Repo staged to : **UserName.github.io/p5-image-gallery**
+* [ ] Grid View & List View filtering from [sample P5: Image Gallery](https://github.com/vcd/p5-image-gallery)
+* [ ] Your Repo named **p5-image-gallery**
+* [ ] Your Repo staged to : **UserName.github.io/p5-image-gallery**
 * [ ] Submit URLs at [Submission Form for P5](https://manikoth.typeform.com/to/U6GurW)
