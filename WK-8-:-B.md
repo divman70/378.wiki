@@ -11,10 +11,13 @@
 * REF: [Khan Academy - Functions](https://www.khanacademy.org/cs/programming/functions)
 
 ## Application
-Objects are use to extend, configure, and customize how functions/actions are called/used. 
 
-* [Foundation's JavaScript Objects](http://foundation.zurb.com/docs/javascript.html)
-* Try not to pass options via _**data-options**_ attribute
+#### Dude! Where's my site? 
+
+* [Dude! Where's my site? - make foo()](http://codepen.io/manikoth/pen/Fksvn)
+* [Dude! Where's my site? - use foo()](http://codepen.io/manikoth/pen/Cswab)
+* [Dude! Where's my site? - future foo()]()
+* [our custom external foo()](http://codepen.io/manikoth/pen/Lpnoj)
 
 #### P5: Image Gallery
 Create repo _**p5-image-gallery**_ and create Grid and List view. 
