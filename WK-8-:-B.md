@@ -2,11 +2,16 @@
 
 ## Concept
 #### Functions
-* Functions contain reusable code. Repeating code? Make it a function. | [Functions: Reusable Code pen]()
-* Functions run when you tell it to run, e.g. call it, on an event, etc. | [Functions: On Event pen]()
-* Functions take parameters or arguments or options. | [Functions: Passing Parameters pen]()
-* Functions, like a factory, can _**return**_ or output data. | [Functions: Returning Values pen]()
-* Function _**scope**_. Where is my data? Global(program wide) or local(only inside function). | [Functions: Returning Values pen]()
+* Functions contain reusable code. Repeating code? Make it a function. | [Functions: Reusable Code pen](http://codepen.io/manikoth/pen/pEAGe)
+
+* Functions run when you tell it to run, e.g. call it, on an event, etc. | [Functions: On Event pen](http://codepen.io/manikoth/pen/cJiGB)
+
+* Functions take parameters or arguments or options. | [Functions: Passing Parameters pen](http://codepen.io/manikoth/pen/HIwJs)
+
+* Functions, like a factory, can _**return**_ or output data. | [Functions: Returning Values pen](http://codepen.io/manikoth/pen/xdvIq)
+
+* Function _**scope**_. Where is my data? Global(program wide) or local(only inside function). | [Functions: Returning Values pen](http://codepen.io/manikoth/pen/bjewp)
+
 * Function naming: Should we name our custom functions show or hide or jQuery? 
 * REF: [Khan Academy - Functions](https://www.khanacademy.org/cs/programming/functions)
 
