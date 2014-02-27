@@ -3,6 +3,9 @@
 ## Concept
 Watch, then complete challenges for [Khan Academy - Functions](https://www.khanacademy.org/cs/programming/functions).
 
+* TextBook: Functions, pg. 218-220
+* [10.5](https://www.dropbox.com/s/iznwua62phqk8hg/chapter10.zip)
+
 #### Functions
 * Functions contain reusable code. Repeating code? Make it a function. | [Functions: Reusable Code pen](http://codepen.io/manikoth/pen/pEAGe)
 
