@@ -27,7 +27,7 @@ Refactor, Dude! Where's my site? to make it reusable.
 
 * [Dude! Where's my site? - make foo()](http://codepen.io/manikoth/pen/Fksvn)
 * [Dude! Where's my site? - use foo()](http://codepen.io/manikoth/pen/Cswab)
-* [Dude! Where's my site? - future foo()]()
+* [Dude! Where's my site? - future foo()](http://codepen.io/manikoth/pen/iKdIh)
 * [our custom external foo()](http://codepen.io/manikoth/pen/Lpnoj)
 * [Add to 378 Starter](https://github.com/vcd/378-Starter)
 
