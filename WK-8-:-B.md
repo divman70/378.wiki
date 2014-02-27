@@ -29,6 +29,7 @@ Refactor, Dude! Where's my site? to make it reusable.
 * [Dude! Where's my site? - use foo()](http://codepen.io/manikoth/pen/Cswab)
 * [Dude! Where's my site? - future foo()]()
 * [our custom external foo()](http://codepen.io/manikoth/pen/Lpnoj)
+* [Add to 378 Starter](https://github.com/vcd/378-Starter)
 
 #### P5: Image Gallery
 Create repo _**p5-image-gallery**_ and create Grid and List view. 
