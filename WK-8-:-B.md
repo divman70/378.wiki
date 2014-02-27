@@ -34,5 +34,6 @@ Refactor, Dude! Where's my site? to make it reusable.
 #### P5: Image Gallery
 Create repo _**p5-image-gallery**_ and create Grid and List view. 
 
+* [Colin's 20min. Sample](https://github.com/vcd/fascinatingpics)
 * [P5: Image Gallery](https://github.com/vcd/378/wiki/P5:-Image-Gallery)
 * Prototyping via [Wireframe.cc](https://wireframe.cc/) for yourself. Not required of project. 
