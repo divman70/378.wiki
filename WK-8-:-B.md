@@ -15,3 +15,9 @@ Objects are use to extend, configure, and customize how functions/actions are ca
 
 * [Foundation's JavaScript Objects](http://foundation.zurb.com/docs/javascript.html)
 * Try not to pass options via _**data-options**_ attribute
+
+#### P5: Image Gallery
+Create repo _**p5-image-gallery**_ and create Grid and List view. 
+
+* [P5: Image Gallery](https://github.com/vcd/378/wiki/P5:-Image-Gallery)
+* Prototyping via [Wireframe.cc](https://wireframe.cc/) for yourself. Not required of project. 
