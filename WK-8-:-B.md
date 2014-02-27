@@ -1,6 +1,8 @@
 # CODE
 
 ## Concept
+Watch, then complete challenges for [Khan Academy - Functions](https://www.khanacademy.org/cs/programming/functions).
+
 #### Functions
 * Functions contain reusable code. Repeating code? Make it a function. | [Functions: Reusable Code pen](http://codepen.io/manikoth/pen/pEAGe)
 
@@ -18,6 +20,7 @@
 ## Application
 
 #### Dude! Where's my site? 
+Refactor, Dude! Where's my site? to make it reusable. 
 
 * [Dude! Where's my site? - make foo()](http://codepen.io/manikoth/pen/Fksvn)
 * [Dude! Where's my site? - use foo()](http://codepen.io/manikoth/pen/Cswab)
