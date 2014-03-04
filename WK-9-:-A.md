@@ -27,6 +27,16 @@ ios/)
 
 # Design
 
-## 
+## Death to Bullshit
+Design for solutions, not for features. 
 
-## Mobile First Design 
+* [Why? Social Media Share links](http://www.lukew.com/ff/entry.asp?1852)
+* [Presentation](http://nunoxei.com/brad-frosts-death-to-bullshit-creativemornings-lecture/)
+* [Slides](http://www.slideshare.net/bradfrostweb/death-to-bullshit)
+* [Mobile First](http://www.abookapart.com/products/mobile-first) is a solution
+
+## P6: Weather
+Apply lessons from Mobile First, and Death to Bullshit to P6.
+
+* Setup repo, add plugin
+* [P6: Weather](https://github.com/vcd/378/wiki/P6:-Weather)
