@@ -38,5 +38,6 @@ Design for solutions, not for features.
 ## P6: Weather
 Apply lessons from Mobile First, and Death to Bullshit to P6.
 
+* [378 Starter](https://github.com/vcd/378-Starter)
 * Setup repo, add plugin
 * [P6: Weather](https://github.com/vcd/378/wiki/P6:-Weather)
