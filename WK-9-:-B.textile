@@ -19,4 +19,12 @@ Repeating code? Loop it. Reference [Khan Academy - Loops](https://www.khanacadem
 
 # DESIGN
 
+## P6: Weather
+Apply lessons from Mobile First, and Death to Bullshit to P6.
 
+#### Mobile First Design
+* [P6: Weather](https://github.com/vcd/378/wiki/P6:-Weather)
+
+#### Icon Fonts
+
+* REF: [Icon Fonts](http://css-tricks.com/flat-icons-icon-fonts/)
