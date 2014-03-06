@@ -1,6 +1,9 @@
 ## Project Definition
 Weather sites are ubiquitous, and contain many non-essential weather related content. 
 
+# Due
+* P6: Weather due Sun. 2/16 at Midnight
+
 Poor Examples of this are: 
 
 * [Weather.com](http://www.b.weather.com/?pin=true)
