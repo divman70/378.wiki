@@ -35,8 +35,7 @@ Google has started a trend of providing only the necessary content. Search for â
 * [Forecast Font](http://forecastfont.iconvau.lt/)
 
 ##Downloads
-* [Simple Weather](http://www.unheap.com/other/standalone-widgets/simpleweather/)
-* Optional [Meteo Icons](http://www.alessioatzeni.com/meteocons/)
+* [Simple Weather Plugin](http://www.unheap.com/other/standalone-widgets/simpleweather/)
 
 ## Past Student Examples
 * [Chris Hagen](http://studentweb.ewu.edu/chagen89/378/p3-final/)
