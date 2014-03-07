@@ -29,7 +29,10 @@ Google has started a trend of providing only the necessary content. Search for â
 
 ## Weather Icon Fonts
 
-* 
+* [Erik Flowers - Weather Icons](http://erikflowers.github.io/weather-icons/)
+* [Meteo Icons](http://www.alessioatzeni.com/meteocons/)
+* [Artill Weather](http://fonts.artill.de/collection/artill-weather-icons)
+* [Forecast Font](http://forecastfont.iconvau.lt/)
 
 ##Downloads
 * [Simple Weather](http://www.unheap.com/other/standalone-widgets/simpleweather/)
