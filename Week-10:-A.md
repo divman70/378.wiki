@@ -5,7 +5,7 @@ Like a file cabinet of data.
 
 * [Khan Academy - Arrays](https://www.khanacademy.org/cs/programming/arrays/)
 
-* Multiple values for same thing? Use an array. | [Basic Array](http://codepen.io/manikoth/pen/dgnGp)
+* Multiple values for same thing? Use an array. | [Basic Array](http://codepen.io/manikoth/pen/sEAqm)
 
 * How big is the array? .length | [Get length of Array](http://codepen.io/manikoth/pen/uCigD)
 
