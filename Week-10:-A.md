@@ -30,7 +30,7 @@ The file cabinent is where, what else is in it, locked, color, size, etc.?
 Apply lessons from Mobile First, and Death to Bullshit to P6.
 
 #### Mobile First Design
-* [P6: Weather](https://github.com/vcd/378/wiki/P6:-Weather)
+* [P6: Weather](https://github.com/vcd/p6-weather)
 
 #### Icon Fonts
 
