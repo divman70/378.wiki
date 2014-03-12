@@ -27,15 +27,18 @@ Google has started a trend of providing only the necessary content. Search for â
 * [Dark Sky app](http://darkskyapp.com/)
 * [Google Weather](https://www.dropbox.com/s/o4ru3xw95zl5oex/Google-Weather.jpg)
 
-## Weather Icon Fonts
+## References
+Code samples and references for this project. 
+ 
+* [Simple Weather Plugin](http://www.unheap.com/other/standalone-widgets/simpleweather/)
+* [CodePens for P6: Weather](http://codepen.io/collection/mieBc/)
+* Default Icon Font for Simple Weather are [Artill Weather](http://fonts.artill.de/collection/artill-weather-icons). Change if you like.
 
+## Weather Icon Fonts
+Optional Icon Fonts if you don't like Simple Weather.  
 * [Erik Flowers - Weather Icons](http://erikflowers.github.io/weather-icons/)
 * [Meteo Icons](http://www.alessioatzeni.com/meteocons/)
-* [Artill Weather](http://fonts.artill.de/collection/artill-weather-icons)
 * [Forecast Font](http://forecastfont.iconvau.lt/)
-
-##Downloads
-* [Simple Weather Plugin](http://www.unheap.com/other/standalone-widgets/simpleweather/)
 
 ## Past Student Examples
 * [Chris Hagen](http://studentweb.ewu.edu/chagen89/378/p3-final/)
