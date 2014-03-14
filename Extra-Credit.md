@@ -1,5 +1,8 @@
 For extra credit, all of these criteria must be met. 
 
+## Due
+* Thursday, March 20th 1-3 pm in Rm. 131
+
 ## 0. Pick a Project
 Choose an existing project P2 to P6. 
 
