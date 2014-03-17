@@ -1,5 +1,6 @@
 ## Due
 * P6: Weather due Sun. 2/16 at Midnight
+* [Sumission Form](https://manikoth.typeform.com/to/Eo9gPe)
 
 ## Project Definition & Goals
 Weather information is ubiquitous but how that information is presented varies greatly. Websites provided non-essential content, ads, and unrelated information. The limited screen size has created a [Mobile First Design](http://zurb.com/word/mobile-first) process. Designers are forced to focus on the content first. The goals are: 
@@ -44,3 +45,6 @@ Optional Icon Fonts if you don't like Simple Weather.
 * [Chris Hagen](http://studentweb.ewu.edu/chagen89/378/p3-final/)
 * [Caroline Hendricksen](http://studentweb.ewu.edu/chenriksen/378/p3-final/)
 * [Tony Kuchar](http://studentweb.ewu.edu/akuchar/378/p3/)
+
+## Submission 
+* [Sumission Form](https://manikoth.typeform.com/to/Eo9gPe)
