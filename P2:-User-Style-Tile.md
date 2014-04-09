@@ -40,7 +40,7 @@ Examples of completed Personas with accompanying Style Tile.
 ## 2. Submission
 Save these items to your repo. Provide URL to the repo. Items to save: 
 
-* [] Create repo named **p2-user-style-tile**
-* [] Add interview Questions to Wiki
-* [] Style Tile for received persona
-* [] Push files to [Provide URL to this repo]()
+* [ ] Create repo named **p2-user-style-tile**
+* [ ] Add interview Questions to Wiki
+* [ ] Style Tile for received persona
+* [ ] Push files to [Provide URL to this repo]()
