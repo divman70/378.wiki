@@ -43,4 +43,4 @@ Save these items to your repo. Provide URL to the repo. Items to save:
 * [ ] Create repo named **p2-user-style-tile**
 * [ ] Add interview Questions to Wiki
 * [ ] Style Tile for received persona
-* [ ] Push files to [Provide URL to this repo]()
+* [ ] [P2 Submission Form](https://manikoth.typeform.com/to/TODKIO)
