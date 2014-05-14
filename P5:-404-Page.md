@@ -18,8 +18,7 @@ Note, the _404.html_ page must be saved to your _**user**_ GitHub staging, i.e. 
 * [Smashing Magazine ](http://www.smashingmagazine.com/2009/01/29/404-error-pages-one-more-time/)
 
 ## Checklist
-[ ] Working 404 page if wrong URL is typed
-[ ] Custom content. Match to existing website, if it exists. 
-[ ] Added jQuery plugin via [Unheap.com](http://www.unheap.com/)
-[ ] [P5: 404 Page submission](https://manikoth.typeform.com/to/OcGcTI)
-
+* [ ] Working 404 page if wrong URL is typed
+* [ ] Custom content. Match to existing website, if it exists. 
+* [ ] Added jQuery plugin via [Unheap.com](http://www.unheap.com/)
+* [ ] [P5: 404 Page submission](https://manikoth.typeform.com/to/OcGcTI)
