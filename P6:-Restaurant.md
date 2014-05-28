@@ -43,7 +43,7 @@ Optionally, use Zurb Templates for a rapid layout and structure.
 What makes this restaurant unique? 
 
 #### Menu (Required)
-* Use [sample menu content](https://github.com/vcd/378/wiki/Sushi-Menu-Content) provided
+* Use our [Sushi Maru Sample menu](https://github.com/vcd/378/wiki/Sushi-Restaurant-Menu) provided
 * Find your own placeholder images. Images do not need to match menu items.
 
 #### Contact (Required)
