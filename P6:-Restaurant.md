@@ -62,6 +62,7 @@ What makes this restaurant unique?
 
 * [ ] Name rep _**p6-restaurant**_
 * [ ] Stage sitemap to : UserName.github.io/p6-restaurant/sitemap.html
+* [ ] One Page design layout. See above.
 * [ ] Add a plugin. Choose from Zurb's Foundation JS or [Unheap.com](http://unheap.com)
 * [ ] Stage to GitHub, e.g. UserName.github.io/p6-restaurant
 * [ ] [Submission Page](https://manikoth.typeform.com/to/rTFWiW)
