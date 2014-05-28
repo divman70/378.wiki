@@ -38,6 +38,7 @@ See examples of one page site designs:
 Optionally, use Zurb Templates for a rapid layout and structure. 
 
 * [Zurb Templates](http://foundation.zurb.com/templates.html)
+
 ## Content Design
 What makes this restaurant unique? 
 
