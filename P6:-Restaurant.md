@@ -13,7 +13,7 @@ You, as the designer, need to address these points.
 * DESIGN: What are **your** solutions to these problems? 
 
 ## Background
-[Maru Sushi Spokane](http://sushimaruspokane.com/) is in need for a redesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
+[Maru Sushi Spokane](http://sushimaruspokane.com/) is in need for a redesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868). How could this be damaging to a [restaurant that received 0 zeros](http://www.today.com/video/today/49836579) by the NY Times.  
 
 A one page site-redesign would solve these problems: 
 
