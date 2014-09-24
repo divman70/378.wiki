@@ -92,9 +92,9 @@ Google's Chrome will be the primary browser. Chrome Dev Tools are included in th
 # Grading & Evaluation
 
 ## Weights
-* Projects 1 to 5 	45%
-* Assignments	        35%
-* TreeHouse Badges      15%
+* Projects 1 to 5 	40%
+* Assignments	        30%
+* TreeHouse Badges      20%
 * In Class Final	10%
 
 ## Scores
