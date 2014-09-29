@@ -134,6 +134,4 @@ Students must do the following to permissibly allow audio and/or also video reco
 * [Read and Understand Student Code of Conduct](http://access.ewu.edu/osrr/osrrpolicies/conductcode)
 
 ## Disability Support
-Disability Support Services 509-359-6871  you to carry out the work as I have outlined it, or which will require academic accommodations, please notify me as soon as possible.
-
-The university is committed to providing support for students with disabilities. If you are a student with physical, learning, emotional, or psychological disabilities needing an accommodation, Manager Disability Support Services or call 509-359-6871.
+Students with Disabilities: Reasonable accommodations are available for students with documented disabilities. If you have a documented disability and need accommodations for this class, contact the Disabilities Support Services Office for assistance. The office is located in Tawanka 121; students are welcome to stop by or phone 509-359-6871
