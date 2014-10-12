@@ -44,10 +44,11 @@ Turn in the Lo-Fi items and complete submission form for Hi-Fi items by **Thur. 
 3. Part III Lo-Fi: paper wireframe sketches
 
 #### Hi-Fi
-Fill out [submission page]() with the appropriate links for
+Fill out [submission page](https://manikoth.typeform.com/to/S9GMm4) with the appropriate links for
 
+* [Hi-Fi Submission](https://manikoth.typeform.com/to/S9GMm4)
 1. Part I Hi-Fi: wiki page
 2. Part II Hi-Fi: SlickMap staged to `USER.github.io/p1-myewu-portal`
-3. Part III Hi-Fi: screens uploaded to InVision app
+3. Part III Hi-Fi: link to shared to InVision app project
 
 
