@@ -20,21 +20,34 @@ Answer the following as completely as possible. Editing the _wiki_ page for `p1-
 ## Part II. Structure
 Organization is important. Define the content for the portal, then define the user flows. Reference [99% Invisible - _Walk This Way_](http://99percentinvisible.org/episode/walk-this-way/) 
 
-1. Part II Lo-Fi: Continue or download paper [site map/user flow template](https://db.tt/nYYyr2n4). Be fast. Iterate often. 
+1. Part II Lo-Fi: Continue or download paper [user flow sitemap template](https://db.tt/nYYyr2n4). Be fast. Iterate often. 
 
-2. Part II Hi-Fi: 
+2. Part II Hi-Fi: Continue user flow sitemap from class or [re-download Slick Map CSS](https://www.astuteo.com/slickmap/). Create a working sitemap user flow with links to prototypes - see Part III. Stage to GitHub at this URL: 
+  - `USER.github.io/p1-myewu-portal`
 
 ## Part III. Prototype
 A prototype should solve defined problems. Avoid solutions to problems that do not exist. A mockup should start with lo-fi wireframes, then evolved into hi-fi mockups. 
+
+1. Part III Lo-Fi: Continue or re-download [mobile sketch sheets](https://db.tt/NvLOoLlx). Be fast. Iterate often. 
+
+2. Part III Hi-Fi: Continue or re-download [PSD Templates](https://www.dropbox.com/s/tfexuwpeak7j84l/P1-PSD-Templates.zip?dl=0). 
+  - Use elements from `foundation-components.psd` to mockup `iphone-template.psd`
+  - Export as images, and upload to InVision App `My EWU Portal`
+  - Link screens from InVisoin app to Part II Hi-Fi. Stage to `USER.github.io/p1-myewu-portal`
 
 ## Submission
 Turn in the Lo-Fi items and complete submission form for Hi-Fi items by **Thur. Oct. 16th at 1pm**
 
 #### Lo-Fi 
-1. Paper notes defining the project started in class
-2. Sitemap 
+1. Part I Lo-Fi: paper notes
+2. Part II Lo-Fi: paper user flow map
+3. Part III Lo-Fi: paper wireframe sketches
 
 #### Hi-Fi
+Fill out [submission page]() with the appropriate links for
 
-Fill out submission page
+1. Part I Hi-Fi: wiki page
+2. Part II Hi-Fi: SlickMap staged to `USER.github.io/p1-myewu-portal`
+3. Part III Hi-Fi: screens uploaded to InVision app
+
 
