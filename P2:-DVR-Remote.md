@@ -1,31 +1,34 @@
 ## Goals
 * Increase **usability** of an existing product - DVR (digital video recorder) remote
-* Practice **low-fidelity sketching**
-* Create a mobile-first designed **rapid prototype** using a framework
+* Continue practicing: 
+  - design for problem solving
+  - Project: definition, planning, and deliverables
+* Create **low-fidelity sketching**
+* Create a **high-fidelity prototype**
+* Due: Oct. 27 at 1pm
 
 ## Background
 Remote controls are notorious for their lack of usability. Too many buttons arranged poorly with inconsistent designs. Today many apps exist - search "remote control" in any app store - to convert mobile devices into touch-screen remote controls. The best apps take advantage of the new interface and the infinite screen space. The worst apps simply mirror physical remotes.
 
-* [Apple Remote](http://www.apple.com/apps/remote)
+* [Apple Remote app](http://www.apple.com/apps/remote)
 * [5 Apps for your Phone](http://gizmodo.com/5982909/5-apps-to-turn-your-phone-into-a-universal-remote)
 
-## Research
-Use research to define the objectives of the project. Gather a collection of physical remotes. Begin to list the requirements in ranked order of importance and usage. Create a new Wiki paged named **DVR App Research** for this content. Add to repo - see below for Setup & Submission.  
+## Part I: Project Definition
 
-* [Example DVR Controls wiki](https://github.com/vcd/p2-dvr-app/wiki/dvr-app-research)
+> Research. Define Problems. Try Solutions.
 
-## Sketching
-Firstly, review available components from Zurb Foundation framework. Second, Use paper mockups/templates to sketch layout, features, and interactions (e.g. off canvas layouts). Quickly sketch and iterate, iterate, iterate. 
+Research to define the objectives of the project. Gather as many physical remotes as possible. Begin to list the requirements in ranked order of importance and usage. Create a new Wiki paged named `DVR App Research` for this content. 
 
-* [Zurb Foundation 5 Documentation](http://foundation.zurb.com/docs/)
-* [Download Prototypes](https://www.dropbox.com/s/05pypp8bv2nsww4/Mobile-Sketchsheet.pdf)
+* [ ] Add your research this starter [DVR App Research wiki](https://github.com/vcd/p2-dvr-app/wiki/dvr-app-research)
+* [ ] Problems solve for features: 
 
-## Prototype
-Using the Zurb 5 Foundation framework, create an interactive mobile prototype. Users should be able to click/tap through the interface. Provided are iPod Touches for testing. Feel free to use your own mobile device also. 
 
-Additional styling is optional. Use existing Foundation UI, or modify to it. Features first, then style. 
+## Part II: Sketching
+Sketch. Iterate. Repeat. 
 
-* [Zurb Foundation 5 Documentation](http://foundation.zurb.com/docs/)
+> Keep asking: What problem am I solving? 
+
+* [ ] Download paper [user flow sitemap template](https://db.tt/nYYyr2n4). Be fast. Iterate often. 
 
 ## Setup & Submission
 
