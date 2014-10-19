@@ -47,11 +47,11 @@ Create a high fidelity prototype using Photoshop (or equivalent) to mockup scree
 Turn in the Lo-Fi items and complete submission form for Hi-Fi items by **Mon. Oct. 27 at 1pm**
 
 #### Lo-Fi 
-[ ] 1. Paper sketches for Part II: Sketching
+* [ ] 1. Paper sketches for Part II: Sketching
 
 #### Hi-Fi
 Fill out [submission page](https://manikoth.typeform.com/to/SVtktq) with the appropriate links
 
 * [Hi-Fi Submission](https://manikoth.typeform.com/to/S9GMm4)
-[] 2. Part I Hi-Fi: wiki page
-[] 3. Part III Hi-Fi: link to shared to InVision app project
+* [ ] 2. Part I Hi-Fi: wiki page
+* [ ] 3. Part III Hi-Fi: link to shared to InVision app project
