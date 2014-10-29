@@ -1,62 +1,38 @@
-## Reference
-* [Sushi Maru menu](http://sushimaruspokane.com/our_menu/)
+Spiral Ecstasy Roll 
+* $11.00
+* Contains Raw Fish 
+* Shrimp, crab stick and avocado rolled with salmon, yellowtail and tuna
 
-## Pricing
-* $1.50 - Yellow
-* $2.25 - Light Blue
-* $2.75 - Red
-* $3.25 - Purple
-* $3.75 - Dark Blue
-* $4.50 - Green
+Big Tempura Maki 
+* $10.00
+* Shrimp, crab stick, chef’s choice of fish and avocado batter fried together and wrapped in rice and nori
 
-## Categories
-* Raw
-* Vegetarian
+Kanki By The Sea 
+* $10.00
+* Eel and avocado rolled in crab stick and tobiko, served on a bed of seaweed salad with a cream sauce
+
+Banzai Roll 
+* $11.00
+* Contains Raw Fish 
+* Salmon, eel, octopus and avocado
+
+Scallop Banzai Roll 
+* $12.00
+* Contains Raw Fish 
+* Salmon, eel, scallops and avocado
+
+Tuna Rio 
+* $12.00
+* Spicy 
+* Shrimp tempura, cream cheese, and spicy mayo in a reverse roll with tuna, baked and topped with hot sauce aand jalapenos
+
+Sheila Maki 
+* $7.00 
 * Spicy
+* Butterfish, crab stick, avocado, masago and spicy mayo in a reverse roll layered with tempura drops and seasoned sweet soy
 
-## Items
-#### Yellow
-* Cucumber Salad (Veggie)
-  - Sliced cucumbers in House Vinegar Dressing with ebi (shrimp)
-
-* Gyoza
-  - Fried dumplings stuffed with shredded pork
-
-#### Light Blue
-* Ika (Raw)
-  - Squid
-
-* Salmon Nigiri (Raw)
-  - Fresh Salmon Nigiri on rice
-
-#### Red
-* Maru Vegi Roll (Veggie)
-  - sliced cucumber, avocado, pickled radish, Yamagobo and Kampyo
-
-* Maguro (Raw)
-  - Slilces of Maguro (Yellowfin Tuna) on rice
-
-#### Purple
-* Spider Roll
-  - Tempura fried soft shell crab with avocado, cucumber, imitation crab, Kaiware (Daikon Sprouts) and Masago to garnish
-
-* Udon
-  - Soy broth and Udon noodles and steamed fish cake 
-
-#### Dark Blue
-* Godzilla Roll (Raw)
-  - Spicy tuna roll topped with Unagi, Tobiko, green onions and chili sauce
-
-* Rainbow Roll (Raw)
-  - California roll topped with salmon, tuna, Izumidai and avocado
-
-#### Green
-* Uni (Raw)
-  - Sea Urchin
-
-* Tuna Sashami (Raw)
-  - 4 pieces of tuna served sashami style 
-
-
-
- 
+Volcano Roll
+* $11.50
+* Spicy 
+* Crab stick, avocado and cream cheese rolled and covered with a unique spicy
+lava sauce
