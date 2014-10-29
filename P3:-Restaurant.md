@@ -8,11 +8,11 @@
 ---
 # Part 0: Setup
 
-1. [X] Create GitHub repo named `p3-restaurant`
-2. [X] InvisionApp project named `p3-restaurant`
-3. [x] Download and understand the [378 Website Starter](https://github.com/vcd/378-website-starter)
-4. [x] Create folder name `style-tile` for `p3-restaurant` repo
-5. [x] Push to GitHub
+* [X] 1. Create GitHub repo named `p3-restaurant`
+* [X] 2. InvisionApp project named `p3-restaurant`
+* [x] 3. Download and understand the [378 Website Starter](https://github.com/vcd/378-website-starter)
+* [x] 4. Create folder name `style-tile` for `p3-restaurant` repo
+* [x] 5. Push to GitHub
 
 ---
 # Part 1: Project Definition
@@ -29,10 +29,10 @@
 * [What I want from a restaurant website via the Oatmeal](http://theoatmeal.com/comics/restaurant_website)
 
 
-[X] 1. Read researched links. Why this project need to exist? 
-[X] 2. Create wiki page named `Restaurant Project Definition`
-[x] 3. [Copy text, and then answer the following questions](https://github.com/vcd/378/wiki/Project-Definition-Questions) in `Restaurant Project Definition` wiki page
-[X] 4. [Sublink URL wiki page](https://manikoth.typeform.com/to/dmxRWe) named `Restaurant Project Definition`
+*[X] 1. Read researched links. Why this project need to exist? 
+*[X] 2. Create wiki page named `Restaurant Project Definition`
+*[x] 3. [Copy text, and then answer the following questions](https://github.com/vcd/378/wiki/Project-Definition-Questions) in `Restaurant Project Definition` wiki page
+*[X] 4. [Sublink URL wiki page](https://manikoth.typeform.com/to/dmxRWe) named `Restaurant Project Definition`
 
 ---
 
@@ -44,13 +44,13 @@
 
 ## Style Tile
 
-[X] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
-[x] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
-[X] 3. Create folder named `style-tile`. 
-[x] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
-[X] 5. Create a Style Tile for your project
-[X] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
-[X] 6. [Sublink URL for style tile](https://manikoth.typeform.com/to/dmxRWe)
+* [X] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
+* [x] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
+* [X] 3. Create folder named `style-tile`. 
+* [x] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
+* [X] 5. Create a Style Tile for your project
+* [X] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
+* [X] 6. [Sublink URL for style tile](https://manikoth.typeform.com/to/dmxRWe)
 
 ## One Page Design
 A one page site-redesign would solve these problems: 
@@ -64,11 +64,11 @@ A one page site-redesign would solve these problems:
 
 ## Sketch
 
-[x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
-[x] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
-[x] 3. Sketch. Iterate. Repeat.
-[x] 4. Take photo/scan paper sketches and put to InvisionApp project `p3-restaurant`
-[x] 5. Peer review of InvisionApp sketches on **Wed. Nov. 5 at 1pm**
+* [x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
+* [x] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
+* [x] 3. Sketch. Iterate. Repeat.
+* [x] 4. Take photo/scan paper sketches and put to InvisionApp project `p3-restaurant`
+* [x] 5. Peer review of InvisionApp sketches on **Wed. Nov. 5 at 1pm**
 
 ---
 
@@ -80,11 +80,11 @@ A one page site-redesign would solve these problems:
 
 ## Prototype
 
-[x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
-[x] 2. Create a working prototype for your design using the Semantic UI framework.
-[x] 3. Override default styling. Protoptype should match style tile and UI patterns from Part II. 
-[x] 4. Stage to URL to `user.github.io/p3-restaurant` staging
-[x] 5. [Submit link to staging](https://manikoth.typeform.com/to/dmxRWe)
+* [x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
+* [x] 2. Create a working prototype for your design using the Semantic UI framework.
+* [x] 3. Override default styling. Protoptype should match style tile and UI patterns from Part II. 
+* [x] 4. Stage to URL to `user.github.io/p3-restaurant` staging
+* [x] 5. [Submit link to staging](https://manikoth.typeform.com/to/dmxRWe)
 
 ---
 
