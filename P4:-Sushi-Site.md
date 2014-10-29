@@ -1,7 +1,8 @@
 ## Background
 [Maru Sushi Spokane](http://sushimaruspokane.com/) is in need for a redesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
 
-[If your menu (design) is bad, there are always alternatives.](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=sushi%20maru%20bellevue%20menu)
+* [If your content (design) is bad, there are alternatives.](http://www.yelp.com/biz/sushi-maru-spokane)
+* [If your menu (design) is bad, there are always alternatives.](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=sushi%20maru%20bellevue%20menu)
 
 ## Design
 A one page site-redesign would solve these problems: 
