@@ -1,3 +1,21 @@
+## Reference
+* [Sushi Maru menu](http://sushimaruspokane.com/our_menu/)
+
+## Pricing
+* $1.50 - Yellow
+* $2.25 - Light Blue
+* $2.75 - Red
+* $3.25 - Purple
+* $3.75 - Dark Blue
+* $4.50 - Green
+
+## Categories
+* Raw
+* Vegetarian
+* Spicy
+
+## Items
+
 ### Spiral Ecstasy Roll 
 * $11.00
 * Contains Raw Fish 
