@@ -1,5 +1,5 @@
 ## Reference
-* [Sushi Maru menu](http://sushimaruspokane.com/our_menu/)
+* [Sushi Maru menu (website currently down)](http://sushimaruspokane.com/our_menu/)
 
 ## Pricing
 * $1.50 - Yellow
