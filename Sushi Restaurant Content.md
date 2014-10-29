@@ -1,5 +1,7 @@
 ## Reference
-* [Sushi Maru menu (website currently down)](http://sushimaruspokane.com/our_menu/). Use [Bellevue location](http://www.sushimarubellevue.com/) as reference
+* [Sushi Maru menu (website currently down)](http://sushimaruspokane.com/our_menu/). 
+* Use [Bellevue location](http://www.sushimarubellevue.com/) as reference 
+* Use 
 
 #### Contact
 * Address Sushi Maru
