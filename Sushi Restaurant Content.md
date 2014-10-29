@@ -2,14 +2,17 @@
 * [Sushi Maru menu (website currently down)](http://sushimaruspokane.com/our_menu/)
 
 ## Pricing
+Prices are organized by plate color, e.g. a yellow plate is $1.50. 
+
 * $1.50 - Yellow
 * $2.25 - Light Blue
 * $2.75 - Red
 * $3.25 - Purple
-* $3.75 - Dark Blue
 * $4.50 - Green
 
 ## Categories
+Items can span multiple categories, e.g. raw and spicy. 
+
 * Raw
 * Vegetarian
 * Spicy
@@ -17,40 +20,32 @@
 ## Items
 
 ### Spiral Ecstasy Roll 
-* $11.00
 * Contains Raw Fish 
 * Shrimp, crab stick and avocado rolled with salmon, yellowtail and tuna
 
 ### Big Tempura Maki 
-* $10.00
 * Shrimp, crab stick, chef’s choice of fish and avocado batter fried together and wrapped in rice and nori
 
 ### Kanki By The Sea 
-* $10.00
 * Eel and avocado rolled in crab stick and tobiko, served on a bed of seaweed salad with a cream sauce
 
 ### Banzai Roll 
-* $11.00
 * Contains Raw Fish 
 * Salmon, eel, octopus and avocado
 
 ### Scallop Banzai Roll 
-* $12.00
 * Contains Raw Fish 
 * Salmon, eel, scallops and avocado
 
 ### Tuna Rio 
-* $12.00
 * Spicy 
 * Shrimp tempura, cream cheese, and spicy mayo in a reverse roll with tuna, baked and topped with hot sauce aand jalapenos
 
 ### Sheila Maki 
-* $7.00 
 * Spicy
 * Butterfish, crab stick, avocado, masago and spicy mayo in a reverse roll layered with tempura drops and seasoned sweet soy
 
 ### Volcano Roll
-* $11.50
 * Spicy 
 * Crab stick, avocado and cream cheese rolled and covered with a unique spicy
 lava sauce
