@@ -1,5 +1,14 @@
 ## Reference
-* [Sushi Maru menu (website currently down)](http://sushimaruspokane.com/our_menu/)
+* [Sushi Maru menu (website currently down)](http://sushimaruspokane.com/our_menu/). Use [Bellevue location](http://www.sushimarubellevue.com/) as reference
+
+#### Contact
+* Address Sushi Maru
+ - River Park Square
+ - 808 West Main Avenue Suite #105
+ - Spokane, WA 99201
+* Phone (509) 455-3900
+* Email maruspokane@gmail.com
+* Map
 
 ## Pricing
 Prices are organized by plate color, e.g. a yellow plate is $1.50. 
