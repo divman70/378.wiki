@@ -17,8 +17,14 @@
 ---
 # Part 1: Project Definition
 
+## Websites 
+[Maru Sushi Spokane](http://sushimaruspokane.com/) is in need of a redesign. Please note, current site is down.
+
+* Use [Bellevue location](http://www.sushimarubellevue.com/) as reference 
+* Use [Archive Site](https://web.archive.org/web/20130130104711/http://sushimaruspokane.com/) as reference
+
 ## Background Research
-[Maru Sushi Spokane](http://sushimaruspokane.com/) is in need of a redesign. Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
+Why this project? Using Guy Fieri as an example, which site is [real](http://guysamerican.com/) and which site is [fake](http://guysamericankitchenandbar.com/)? The fake site is [damaging the brand](http://www.huffingtonpost.com/2013/02/20/guy-fieri-parody-site_n_2724234.html#slide=1756868)
 
 ### Consequences of Bad Design
 * [If your content (design) is bad, there are alternatives.](http://www.yelp.com/biz/sushi-maru-spokane)
@@ -91,4 +97,3 @@ A one page site-redesign would solve these problems:
 > Part III: **Mon. Nov. 10 at 1pm**
 
 ---
-
