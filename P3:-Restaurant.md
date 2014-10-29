@@ -29,10 +29,10 @@
 * [What I want from a restaurant website via the Oatmeal](http://theoatmeal.com/comics/restaurant_website)
 
 
-*[X] 1. Read researched links. Why this project need to exist? 
-*[X] 2. Create wiki page named `Restaurant Project Definition`
-*[x] 3. [Copy text, and then answer the following questions](https://github.com/vcd/378/wiki/Project-Definition-Questions) in `Restaurant Project Definition` wiki page
-*[X] 4. [Sublink URL wiki page](https://manikoth.typeform.com/to/dmxRWe) named `Restaurant Project Definition`
+* [X] 1. Read researched links. Why this project need to exist? 
+* [X] 2. Create wiki page named `Restaurant Project Definition`
+* [x] 3. [Copy text, and then answer the following questions](https://github.com/vcd/378/wiki/Project-Definition-Questions) in `Restaurant Project Definition` wiki page
+* [X] 4. [Sublink URL wiki page](https://manikoth.typeform.com/to/dmxRWe) named `Restaurant Project Definition`
 
 ---
 
