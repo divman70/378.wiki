@@ -38,7 +38,7 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 * [X] 1. Read researched links. Why this project need to exist? 
 * [X] 2. Create wiki page named `Restaurant Project Definition`
 * [x] 3. [Copy text, and then answer the following questions](https://github.com/vcd/378/wiki/Project-Definition-Questions) in `Restaurant Project Definition` wiki page
-* [X] 4. ==> [Sublink URL wiki page](https://manikoth.typeform.com/to/dmxRWe) <=== named `Restaurant Project Definition`
+* [X] 4. ==> [SUBMISSION FORM for wiki page](https://manikoth.typeform.com/to/dmxRWe) <=== named `Restaurant Project Definition`
 
 ---
 
@@ -56,7 +56,7 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 * [x] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
 * [X] 5. Create a Style Tile for your project
 * [X] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
-* [X] 7. ==> [Sublink URL for style tile](https://manikoth.typeform.com/to/dmxRWe) <==
+* [X] 7. ==> [SUBMISSION FORM for for style tile](https://manikoth.typeform.com/to/dmxRWe) <==
 
 ## One Page Design
 A one page site-redesign would solve these problems: 
@@ -90,7 +90,7 @@ A one page site-redesign would solve these problems:
 * [x] 2. Create a working prototype for your design using the Semantic UI framework.
 * [x] 3. Override default styling. Protoptype should match style tile and UI patterns from Part II. 
 * [x] 4. Stage to URL to `user.github.io/p3-restaurant` staging
-* [x] 5. ==> [Submit link to staging](https://manikoth.typeform.com/to/dmxRWe) <==
+* [x] 5. ==> [SUBMISSION FORM for staging](https://manikoth.typeform.com/to/dmxRWe) <==
 
 ---
 
