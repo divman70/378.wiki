@@ -50,13 +50,13 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 
 ## Style Tile
 
-* [X] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
-* [x] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
-* [X] 3. Create folder named `style-tile`. 
-* [x] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
-* [X] 5. Create a Style Tile for your project
-* [X] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
-* [X] 7. ==> [SUBMISSION FORM for for style tile](https://manikoth.typeform.com/to/dmxRWe) <==
+* [ ] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
+* [ ] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
+* [ ] 3. Create folder named `style-tile`. 
+* [ ] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
+* [ ] 5. Create a Style Tile for your project
+* [ ] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
+* [ ] 7. ==> [SUBMISSION FORM for for style tile](https://manikoth.typeform.com/to/dmxRWe) <==
 
 ## One Page Design
 A one page site-redesign would solve these problems: 
@@ -70,11 +70,15 @@ A one page site-redesign would solve these problems:
 
 ## Sketch
 
-* [x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
-* [x] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
-* [x] 3. Sketch. Iterate. Repeat.
-* [x] 4. Take photo/scan paper sketches and put to InvisionApp project `p3-restaurant`
-* [x] 5. Peer review of InvisionApp sketches on **Wed. Nov. 5 at 1pm**
+* [ ] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
+* [ ] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
+* [ ] 3. Three(3) Sketches for: 
+	- [ ] Mobile at max width 320 pixels
+  	- [ ] Tablet at max width 768 pixels
+  	- [ ] Desktop at max width 1140 pixels
+* [ ] 3. Sketch. Iterate. Repeat.
+* [ ] 4. Take photo/scan paper sketches and upload to InvisionApp project `p3-restaurant` for peer review
+* [ ] 5. Peer review of InvisionApp sketches on **Wed. Nov. 5 at 1pm**
 
 ---
 
@@ -86,11 +90,11 @@ A one page site-redesign would solve these problems:
 
 ## Prototype
 
-* [x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
-* [x] 2. Create a working prototype for your design using the Semantic UI framework.
-* [x] 3. Override default styling. Protoptype should match style tile and UI patterns from Part II. 
-* [x] 4. Stage to URL to `user.github.io/p3-restaurant` staging
-* [x] 5. ==> [SUBMISSION FORM for staging](https://manikoth.typeform.com/to/dmxRWe) <==
+* [ ] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
+* [ ] 2. Create a working prototype for your design using the Semantic UI framework.
+* [ ] 3. Override default styling. Protoptype should match style tile and UI patterns from Part II. 
+* [ ] 4. Stage to URL to `user.github.io/p3-restaurant` staging
+* [ ] 5. ==> [SUBMISSION FORM for staging](https://manikoth.typeform.com/to/dmxRWe) <==
 
 ---
 
