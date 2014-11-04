@@ -34,7 +34,6 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 * [Why are restaurant websites so horrifically bad? via Slate](http://www.slate.com/articles/technology/technology/2011/08/overdone.html)
 * [What I want from a restaurant website via the Oatmeal](http://theoatmeal.com/comics/restaurant_website)
 
-
 * [X] 1. Read researched links. Why this project need to exist? 
 * [X] 2. Create wiki page named `Restaurant Project Definition`
 * [x] 3. [Copy text, and then answer the following questions](https://github.com/vcd/378/wiki/Project-Definition-Questions) in `Restaurant Project Definition` wiki page
@@ -50,6 +49,7 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 
 ## Style Tile
 
+* [ ] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
 * [ ] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
 * [ ] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
 * [ ] 3. Create folder named `style-tile`. 
@@ -61,6 +61,7 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 ## One Page Design
 A one page site-redesign would solve these problems: 
 
+* See [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
 * Provide the information current sushi diners want
 * Attract new or potential sushi diners
 * Create a website reflective of the restaurants brand identity 
@@ -70,6 +71,7 @@ A one page site-redesign would solve these problems:
 
 ## Sketch
 
+* [ ] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
 * [ ] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
 * [ ] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
 * [ ] 3. Three(3) Sketches for: 
@@ -90,6 +92,7 @@ A one page site-redesign would solve these problems:
 
 ## Prototype
 
+* [ ] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
 * [ ] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
 * [ ] 2. Create a working prototype for your design using the Semantic UI framework.
 * [ ] 3. Override default styling. Protoptype should match style tile and UI patterns from Part II. 
