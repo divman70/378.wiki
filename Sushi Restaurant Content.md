@@ -27,7 +27,7 @@ Items can span multiple categories, e.g. raw and spicy.
 * Vegetarian
 * Spicy
 
-## Items
+## Menu Items
 
 ### Spiral Ecstasy Roll
 * Yellow Plate
@@ -35,7 +35,6 @@ Items can span multiple categories, e.g. raw and spicy.
 * Shrimp, crab stick and avocado rolled with salmon, yellowtail and tuna
 
 ### Big Tempura Maki
-* Light Blue Plate
 * Yellow Plate 
 * Shrimp, crab stick, chef’s choice of fish and avocado batter fried together and wrapped in rice and nori
 
@@ -44,7 +43,7 @@ Items can span multiple categories, e.g. raw and spicy.
 * Eel and avocado rolled in crab stick and tobiko, served on a bed of seaweed salad with a cream sauce
 
 ### Banzai Roll
-* Red Plate
+* Light Blue Plate 
 * Contains Raw Fish 
 * Salmon, eel, octopus and avocado
 
