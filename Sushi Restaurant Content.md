@@ -10,10 +10,12 @@
  - Spokane, WA 99201
 * Phone (509) 455-3900
 * Email maruspokane@gmail.com
-* Map
+
+#### Map
+* [Google Map of Address](https://goo.gl/maps/wGXZR)
 
 ## Pricing
-Prices are organized by plate color, e.g. a yellow plate is $1.50. 
+Prices are determined by plate color, e.g. a yellow plate is $1.50. 
 
 * $1.50 - Yellow
 * $2.25 - Light Blue
