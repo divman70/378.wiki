@@ -49,14 +49,14 @@ Why this project? Using Guy Fieri as an example, which site is [real](http://guy
 
 ## Style Tile
 
-* [ ] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
-* [ ] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
-* [ ] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
-* [ ] 3. Create folder named `style-tile`. 
-* [ ] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
-* [ ] 5. Create a Style Tile for your project
-* [ ] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
-* [ ] 7. ==> [SUBMISSION FORM for for style tile](https://manikoth.typeform.com/to/dmxRWe) <==
+* [x] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
+* [x] 1. Reference [Samantha Warren's Style Tiles](http://styletil.es/) and also [Style Tiles and How They Work](http://alistapart.com/article/style-tiles-and-how-they-work)
+* [x] 2. [Download 378 Website Starter](https://github.com/vcd/378-website-starter)
+* [x] 3. Create folder named `style-tile`. 
+* [x] 4. Add files from [Download Style Tile Template](https://github.com/vcd/style-tile-template) files
+* [x] 5. Create a Style Tile for your project
+* [x] 6. Stage to GitHub existing `style-tile` folder for `p3-restaurant` repo 
+* [x] 7. ==> [SUBMISSION FORM for for style tile](https://manikoth.typeform.com/to/dmxRWe) <==
 
 ## One Page Design
 A one page site-redesign would solve these problems: 
@@ -71,16 +71,16 @@ A one page site-redesign would solve these problems:
 
 ## Sketch
 
-* [ ] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
-* [ ] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
-* [ ] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
-* [ ] 3. Three(3) Sketches for: 
-	- [ ] Mobile at max width 320 pixels
-  	- [ ] Tablet at max width 768 pixels
-  	- [ ] Desktop at max width 1140 pixels
-* [ ] 3. Sketch. Iterate. Repeat.
-* [ ] 4. Take photo/scan paper sketches and upload to InvisionApp project `p3-restaurant` for peer review
-* [ ] 5. Peer review of InvisionApp sketches on **Wed. Nov. 5 at 1pm**
+* [x] 0. [Content for Website](https://github.com/vcd/378/wiki/Sushi-Restaurant-Content). Add more if you like. 
+* [x] 1. Reference available [UI Patterns for Semantic UI](http://semantic-ui.com/)
+* [x] 2. [Download mobile, tablet, &amp; desktop](https://db.tt/5OeXYFTx) paper wireframe template
+* [x] 3. Three(3) Sketches for: 
+	- [x] Mobile at max width 320 pixels
+  	- [x] Tablet at max width 768 pixels
+  	- [x] Desktop at max width 1140 pixels
+* [x] 3. Sketch. Iterate. Repeat.
+* [x] 4. Take photo/scan paper sketches and upload to InvisionApp project `p3-restaurant` for peer review
+* [x] 5. Peer review of InvisionApp sketches on **Wed. Nov. 5 at 1pm**
 
 ---
 
