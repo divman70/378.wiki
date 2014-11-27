@@ -1,24 +1,31 @@
-## Due
-* P6: Weather due Sun. 2/16 at Midnight
-* [Sumission Form](https://manikoth.typeform.com/to/Eo9gPe)
+# PX: Weather App
 
-## Project Definition & Goals
+## Goals
+* Practice
+* Continue practicing Low to high fidelity design process
+* Create a mobile website design
+* Use the [Semantic UI](http://semantic-ui.com) framework
+* Due: _**Day, Month XX at XX am/pm**_
+
+## Part 0: Setup
+
+* [ ] 1. Download [378 Website Starter](https://github.com/vcd/378-website-starter)
+* [ ] 2. Rename to `px-weather`
+* [ ] 3. Download [Simple Weather plugin](http://simpleweatherjs.com/)
+* [ ] 4. Install plugin to to `px-weather`
+* [ ] 5. Stage to `gh-pages` branch at `USER.github.io/px-weather`
+
+## Part 1: Research
 Weather information is ubiquitous but how that information is presented varies greatly. Websites provided non-essential content, ads, and unrelated information. The limited screen size has created a [Mobile First Design](http://zurb.com/word/mobile-first) process. Designers are forced to focus on the content first. The goals are: 
 
-1. Understand and apply Mobile First Design process. Reference [Zurb's Mobile First Design](http://zurb.com/word/mobile-first) and [Brad Frost's Mobile First Design](http://bradfrostweb.com/blog/web/mobile-first-responsive-web-design/)
-
-2. Extend the [Simple Weather](http://www.unheap.com/other/standalone-widgets/simpleweather/) jQuery plugin and [Zurb Foundation Framework](http://foundation.zurb.com/)
-
-3. Use icon fonts. Icon font's are a relatively new way to add icons to sites and apps without image files. Great for Mobile First Design.
-
-## Poor Examples
+### Bad Examples
 
 * [Weather.com](http://www.b.weather.com/?pin=true)
 * [Yahoo Weather](http://weather.yahoo.com/)
 * [Accuweather](http://www.accuweather.com/en/us/cheney-wa/99004/weather-forecast/336377)
 * [Locally - KREM](http://www.krem.com/weather)
 
-## Good Examples
+### Good Examples
 
 Google has started a trend of providing only the necessary content. Search for “weather” and only the forecast will be listed. Content first is a not a new concept in graphic design. Your design challenge to reinterpret (redesign) the display weather information (content). How can we change the interaction? How can the visuals be improved, e.g. icons, or graphic? Why is it presented so differently on many sites? 
 
@@ -27,24 +34,31 @@ Google has started a trend of providing only the necessary content. Search for �
 * [Conditions app](http://conditionsapp.com/)
 * [Dark Sky app](http://darkskyapp.com/)
 * [Google Weather](https://www.dropbox.com/s/o4ru3xw95zl5oex/Google-Weather.jpg)
+* Search app stores for even more
+
+## Part 3: Sketching
+
+* [ ] 1. Review available UI patterns from the [Semantic UI](http://semantic-ui.com)
+* [ ] 2. Download [mobile sketch sheets](https://www.dropbox.com/s/aje738h22yrbdn1/mobile-sketch-sheets.pdf?dl=0)
+* [ ] 3. Sketch. Iterate. Repeat. 
+
+### Part 4: Prototype
+
+* [ ] 1. Create a working prototype using [Simple Weather plugin](http://simpleweatherjs.com/) within the [Semantic UI](http://semantic-ui.com) framework
+* [ ] 2. Override default styling with your styling
+* [ ] 3. Build. Test. Repeat. 
+* [ ] 4. Stage to `gh-pages` branch at `USER.github.io/px-weather`
 
 ## References
 Code samples and references for this project. 
- 
-* [Simple Weather Plugin](http://www.unheap.com/other/standalone-widgets/simpleweather/)
-* [CodePens for P6: Weather](http://codepen.io/collection/mieBc/)
-* Default Icon Font for Simple Weather are [Artill Weather](http://fonts.artill.de/collection/artill-weather-icons). Change if you like.
 
-## Weather Icon Fonts
-Optional Icon Fonts if you don't like Simple Weather.  
-* [Erik Flowers - Weather Icons](http://erikflowers.github.io/weather-icons/)
-* [Meteo Icons](http://www.alessioatzeni.com/meteocons/)
-* [Forecast Font](http://forecastfont.iconvau.lt/)
+* [Semantic UI](http://semantic-ui.com) 
+* [Simple Weather Plugin](http://www.unheap.com/other/standalone-widgets/simpleweather/)
+* [CodePens for PX: Weather App](http://codepen.io/collection/mieBc/)
 
 ## Past Student Examples
 * [Chris Hagen](http://studentweb.ewu.edu/chagen89/378/p3-final/)
 * [Caroline Hendricksen](http://studentweb.ewu.edu/chenriksen/378/p3-final/)
-* [Tony Kuchar](http://studentweb.ewu.edu/akuchar/378/p3/)
 
 ## Submission 
-* [Sumission Form](https://manikoth.typeform.com/to/Eo9gPe)
+* [Submission Form](#)
