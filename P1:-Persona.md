@@ -50,4 +50,4 @@ Did you?
 * [ ] Create to your _**p1-persona**_ wiki page named _**content**_
 * [ ]  Print Persona - in color - to 8.5" x 11" paper
 * [ ] Bring printed persona to class
-* [ ] See [Course Outline](https://www.dropbox.com/s/42vh9ffs2mvdleg/378-Course-Outline.pdf) for due dates
+* [ ] Submit necessary files and/or links on _**P1: Persona**_ via Canvas
