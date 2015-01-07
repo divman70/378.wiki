@@ -24,6 +24,7 @@ See Student Examples below.
 
 * Create to your _**p1-persona**_ wiki page named _**content**_
 * Add 50 or more words that personify you. E.g. graphic, illustrator, vector
+* Refer to Part _0. Research_
 
 ## 2. PRODUCTION 
 Create a Persona for your from **0. Research**. 
