@@ -22,7 +22,7 @@ See Student Examples below.
 
 ## 1. CONTENT
 
-* Create a file **my-lorem.txt** 
+* Create to your _**p1-persona**_ wiki page named _**content**_
 * Add 50 or more words that personify you. E.g. graphic, illustrator, vector
 
 ## 2. PRODUCTION 
@@ -30,11 +30,11 @@ Create a Persona for your from **0. Research**.
 
 * [Download Persona Template](https://www.dropbox.com/s/jqx1u2f25d3i3tm/p1-persona-template.psd) 
 * Add single image of yourself in your environment
-* Items can be from your bag, house, or environment
+* Items can be from your bag, house, or environment in a knolled patter
 * REF: [Flickr Pool of Personas](http://www.flickr.com/photos/jasontravis/sets/72157603258446753/with/8615717541/)
 
 ## Student Examples
-Examples of completed Personas (some with accompanying Style Tiles). 
+Examples of completed Personas. NOTE: Do Not complete a Style Tile. 
 
 * [Devyn J.](http://jimjam56.github.io/Persona-Research/)
 * [Tyler W.](http://natejohnston.github.io/Persona-Research/)
@@ -46,7 +46,7 @@ Examples of completed Personas (some with accompanying Style Tiles).
 Did you? 
 
 [ ] Create a repo named _**p1-persona**_ pushed to GitHub
-[ ] Create a file _**my-lorem.txt**_
+[ ] Create to your _**p1-persona**_ wiki page named _**content**_
 [ ] Print Persona - in color - to 8.5" x 11" paper
 [ ] Bring printed persona to class
-[ ] Complete [submission form](https://manikoth.typeform.com/to/VtnJ8u)
+[ ] See [Course Outline](https://www.dropbox.com/s/42vh9ffs2mvdleg/378-Course-Outline.pdf) for due dates
