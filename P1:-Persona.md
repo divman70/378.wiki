@@ -4,7 +4,7 @@
 * Be prepared to trade your Persona
 
 ## Background
-Personas are used to help identify characteristics of users. Personas can be very detailed, or generalized. Organize content using a technique called [Knolling](http://knolling.org/), or the practice of organizing objects in parallel or at 90° angles.  
+Personas are used to help identify characteristics of users. Personas can be very detailed, or generalized. Organize content using a technique called [Knolling](http://kottke.org/14/03/always-be-knolling), or the practice of organizing objects in parallel or at 90° angles.  
 
 Detailed personas for example identify: age, computer proficiency, income range. For example: Male, 18-24, college student. 
 
