@@ -45,8 +45,8 @@ Examples of completed Personas. NOTE: Do Not complete a Style Tile.
 ## Submission
 Did you? 
 
-[ ] Create a repo named _**p1-persona**_ pushed to GitHub
-[ ] Create to your _**p1-persona**_ wiki page named _**content**_
-[ ] Print Persona - in color - to 8.5" x 11" paper
-[ ] Bring printed persona to class
-[ ] See [Course Outline](https://www.dropbox.com/s/42vh9ffs2mvdleg/378-Course-Outline.pdf) for due dates
+* [ ] Create a repo named _**p1-persona**_ pushed to GitHub
+* [ ] Create to your _**p1-persona**_ wiki page named _**content**_
+* [ ]  Print Persona - in color - to 8.5" x 11" paper
+* [ ] Bring printed persona to class
+* [ ] See [Course Outline](https://www.dropbox.com/s/42vh9ffs2mvdleg/378-Course-Outline.pdf) for due dates
