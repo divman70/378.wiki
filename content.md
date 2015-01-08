@@ -1,2 +1,1 @@
-
-Hello world!
+My name is Darik Koch and I’m a senior at Eastern Washington University majoring in Visual Communication Design with a minor in communications. I like playing videos games and watching movies in my spare time. When I graduate in the spring of 2015 I plan on going back home to start working at a graphic design firm in the Seattle area. 
